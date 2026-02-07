@@ -2,7 +2,7 @@ This repository showcases my Exploratory Data Analysis (EDA) work on various dat
 
 The projects included here highlight:
 
-Data cleaning and preprocessing techniques
+-Data cleaning and preprocessing techniques
 
 -Handling missing and inconsistent data
 
